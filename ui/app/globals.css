@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  /* Subtle gradient background for a modern, airy feel */
+  @apply bg-gradient-to-b from-slate-50 to-slate-100 text-gray-900;
+}

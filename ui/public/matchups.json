@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2025-11-30T15:49:47.794950Z",
+  "matchups": [
+    {
+      "home": "26",
+      "away": "ARI",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    {
+      "home": "NYJ",
+      "away": "ATL",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    {
+      "home": "2",
+      "away": "NO",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    {
+      "home": "IND",
+      "away": "11",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    {
+      "home": "14",
+      "away": "LV",
+      "kickoff": "2025-11-30T21:25:00Z"
+    },
+    {
+      "home": "TEN",
+      "away": "JAX",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    {
+      "home": "25",
+      "away": "32",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    {
+      "home": "PIT",
+      "away": "4",
+      "kickoff": "2025-11-30T21:25:00Z"
+    },
+    {
+      "home": "SEA",
+      "away": "MIN",
+      "kickoff": "2025-11-30T21:05:00Z"
+    },
+    {
+      "home": "CLE",
+      "away": "30",
+      "kickoff": "2025-11-30T18:00:00Z"
+    }
+  ],
+  "teamMap": {
+    "26": {
+      "opp": "ARI",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "ARI": {
+      "opp": "26",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "NYJ": {
+      "opp": "ATL",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "ATL": {
+      "opp": "NYJ",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "2": {
+      "opp": "NO",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "NO": {
+      "opp": "2",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "IND": {
+      "opp": "11",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "11": {
+      "opp": "IND",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "14": {
+      "opp": "LV",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T21:25:00Z"
+    },
+    "LV": {
+      "opp": "14",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T21:25:00Z"
+    },
+    "TEN": {
+      "opp": "JAX",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "JAX": {
+      "opp": "TEN",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "25": {
+      "opp": "32",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "32": {
+      "opp": "25",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "PIT": {
+      "opp": "4",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T21:25:00Z"
+    },
+    "4": {
+      "opp": "PIT",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T21:25:00Z"
+    },
+    "SEA": {
+      "opp": "MIN",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T21:05:00Z"
+    },
+    "MIN": {
+      "opp": "SEA",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T21:05:00Z"
+    },
+    "CLE": {
+      "opp": "30",
+      "homeAway": "home",
+      "kickoff": "2025-11-30T18:00:00Z"
+    },
+    "30": {
+      "opp": "CLE",
+      "homeAway": "away",
+      "kickoff": "2025-11-30T18:00:00Z"
+    }
+  }
+}

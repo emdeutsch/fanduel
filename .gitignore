@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+package-lock.json
+
+# Next.js
+.next/
+
+# Database
+*.db
+db/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files
+tmp_etl/
+
+# Claude
+.claude/
